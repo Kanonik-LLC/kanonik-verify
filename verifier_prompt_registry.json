@@ -1,0 +1,11 @@
+{
+  "note": "SHA-256 content hashes of the released Kanonik Verifier LLM prompts (hashes only, no prompt text). chain/verify.py confirms every LLM-tier verifier.verdict.v1 prompt_hash is one of these — offline Tier-3 prompt-integrity verification without exposing prompt IP.",
+  "prompts": {
+    "applicability/v1": "sha256:8e27ed7868dd9cfec31db1b96b6b19a2b0a19d7d8c7e4891a6dc53e52c679af9",
+    "conformance/v1": "sha256:11e336518b2a67701168d8ed3302dbd5a8a2c787f0f1eedfa23f24e223dcb3e0",
+    "link/v1": "sha256:6218fb39bfdc6c20be8bb11b55c19fd92d3cff35c28c32acca0d962067f40953",
+    "mapping/v1": "sha256:25a4160baee485e21ab7c314ef4ce359025bc6fd8ae61de8d27621874ec7c86e",
+    "soundness/v1": "sha256:0db400caedf8f1e7bad53b686eae12fe56281e37819686c9bd0741d52e4f3d27"
+  },
+  "schema_version": "v1"
+}
